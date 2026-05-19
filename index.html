@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hannah Schweiger — Violinist. Upcoming student at San Francisco Conservatory of Music. Classical performance, artistry, and storytelling." />
+  <meta property="og:title" content="Hannah Schweiger — Violinist" />
+  <meta property="og:description" content="Classical performance, artistry, and storytelling." />
+  <title>Hannah Schweiger — Violinist</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Page overlay for transitions -->
+  <style>
+    #page-overlay {
+      position: fixed; inset: 0;
+      background: var(--espresso);
+      z-index: 9997;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body data-page="home">
+
+  <div id="page-overlay"></div>
+  <div id="header-mount"></div>
+  <div id="nav-mobile" class="nav-mobile"></div>
+
+  <!-- ======================================================
+       HERO — Cinematic Fullscreen
+       ====================================================== -->
+  <section class="home-hero">
+
+    <!-- Three.js canvas fills hero -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Hero overlay gradient -->
+    <div class="home-hero__overlay"></div>
+
+    <!-- Hero content -->
+    <div class="home-hero__content">
+      <span class="hero-eyebrow t-label">Violinist &mdash; San Francisco Conservatory of Music</span>
+
+      <h1 class="hero-name t-display">Hannah<br>Schweiger</h1>
+
+      <p class="hero-title t-label" style="color: var(--gold-lt); margin-top: 20px; letter-spacing: 0.28em;">
+        Violin
+      </p>
+
+      <p class="hero-subtitle">
+        Classical performance, artistry, and storytelling.
+      </p>
+
+      <div class="hero-cta">
+        <a href="performances.html" class="btn btn-light btn-arrow">View Performances</a>
+        <a href="about.html" class="btn btn-gold" style="margin-left: 16px;">About Hannah</a>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll-hint">
+      <span class="t-caption" style="color: rgba(250,247,240,0.4);">Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+
+  </section>
+
+  <!-- ======================================================
+       TICKER — Repertoire Strip
+       ====================================================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">Beethoven — Violin Sonata No. 5 "Spring"</span>
+      <span class="ticker-item">Brahms — Violin Concerto in D major</span>
+      <span class="ticker-item">Bach — Partita No. 2 in D minor</span>
+      <span class="ticker-item">Sibelius — Violin Concerto in D minor</span>
+      <span class="ticker-item">Mendelssohn — Violin Concerto in E minor</span>
+      <span class="ticker-item">Mozart — Violin Concerto No. 5</span>
+      <span class="ticker-item">Prokofiev — Violin Sonata No. 1</span>
+      <span class="ticker-item">Ysaÿe — Sonata for Solo Violin No. 2</span>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       INTRO — Short artistic statement
+       ====================================================== -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="home-intro">
+
+        <div class="home-intro__left">
+          <div class="section-eyebrow reveal-up">
+            <span class="t-label">About</span>
+          </div>
+          <h2 class="t-section reveal-up" style="margin-bottom: 32px;">
+            Music as a<br>way of being
+          </h2>
+          <div class="divider-v" style="margin: 0 0 32px 0;"></div>
+        </div>
+
+        <div class="home-intro__right">
+          <p class="t-body reveal-up" style="margin-bottom: 24px;">
+            Hannah Schweiger is an emerging violinist whose artistry bridges the precision of classical tradition with the emotional immediacy of live performance. Trained at Pacifica Christian High School and preparing for advanced study at the San Francisco Conservatory of Music, Hannah brings both technical command and deep musical intuition to every performance.
+          </p>
+          <p class="t-body reveal-up" style="margin-bottom: 40px;">
+            From chamber music to solo recital, her playing is defined by a rare combination of architectural clarity and lyrical warmth — qualities that have earned her recognition at regional and national competitions alike.
+          </p>
+          <a href="about.html" class="btn btn-dark btn-arrow reveal-up">Full Biography</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SFCM FEATURE — Upcoming studies
+       ====================================================== -->
+  <section class="home-conservatory">
+    <div class="home-conservatory__img-col">
+      <div class="img-wrap" style="height: 100%;">
+        <img
+          src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=900&q=80"
+          alt="Violin close-up — artistry in detail"
+          class="parallax-img"
+        />
+        <div class="img-overlay"></div>
+      </div>
+    </div>
+
+    <div class="home-conservatory__text-col">
+      <div class="section-eyebrow reveal-up">
+        <span class="t-label">Next Chapter</span>
+      </div>
+      <h2 class="t-section reveal-up" style="margin-bottom: 24px;">
+        San Francisco<br>Conservatory<br><em style="color: var(--gold);">of Music</em>
+      </h2>
+      <p class="t-body reveal-up" style="margin-bottom: 32px;">
+        Hannah will begin her undergraduate studies at the San Francisco Conservatory of Music — one of the foremost institutions for classical music training in the United States. This next chapter represents both the culmination of years of dedicated study and the opening of an extraordinary new artistic horizon.
+      </p>
+      <a href="resume.html" class="btn btn-light btn-arrow reveal-up">View Full Résumé</a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       STATS — Numbers
+       ====================================================== -->
+  <section class="section-pad" style="background: var(--cream);">
+    <div class="container">
+      <div class="stat-row" style="justify-content: center; gap: clamp(48px, 8vw, 120px);">
+        <div class="stat-item" style="text-align: center;">
+          <div class="stat-number count-up" data-target="14" data-suffix="+">0+</div>
+          <div class="stat-label">Years of Study</div>
+        </div>
+        <div class="stat-item" style="text-align: center;">
+          <div class="stat-number count-up" data-target="30" data-suffix="+">0+</div>
+          <div class="stat-label">Performances</div>
+        </div>
+        <div class="stat-item" style="text-align: center;">
+          <div class="stat-number count-up" data-target="8" data-suffix="">0</div>
+          <div class="stat-label">Competition Awards</div>
+        </div>
+        <div class="stat-item" style="text-align: center;">
+          <div class="stat-number count-up" data-target="1" data-suffix="">0</div>
+          <div class="stat-label">Book in Progress</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FEATURED PERFORMANCES
+       ====================================================== -->
+  <section class="section-pad">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 56px;">
+        <div>
+          <div class="section-eyebrow reveal-up">
+            <span class="t-label">Featured</span>
+          </div>
+          <h2 class="t-section reveal-up">Performances</h2>
+        </div>
+        <a href="performances.html" class="btn btn-dark btn-arrow reveal">All Performances</a>
+      </div>
+
+      <div class="perf-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;">
+
+        <article class="perf-card">
+          <div class="perf-card-img">
+            <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=600&q=80" alt="Spring Recital performance" />
+          </div>
+          <div class="perf-card-body">
+            <div class="perf-card-date">Spring 2024</div>
+            <div class="perf-card-title">Spring Recital</div>
+            <div class="perf-card-venue">Pacifica Christian — Main Auditorium</div>
+          </div>
+        </article>
+
+        <article class="perf-card">
+          <div class="perf-card-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Chamber music concert" />
+          </div>
+          <div class="perf-card-body">
+            <div class="perf-card-date">Winter 2023</div>
+            <div class="perf-card-title">Chamber Concert</div>
+            <div class="perf-card-venue">Orange County String Festival</div>
+          </div>
+        </article>
+
+        <article class="perf-card">
+          <div class="perf-card-img">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80" alt="Competition performance" />
+          </div>
+          <div class="perf-card-body">
+            <div class="perf-card-date">Fall 2023</div>
+            <div class="perf-card-title">Young Artists Competition</div>
+            <div class="perf-card-venue">CAPMT State Conference</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       QUOTE SECTION
+       ====================================================== -->
+  <section style="background: var(--espresso); overflow: hidden; position: relative;">
+    <div class="cinematic-num" style="position: absolute; right: -2%; bottom: -8%; color: transparent; -webkit-text-stroke: 1px rgba(250,247,240,0.04);" aria-hidden="true">XII</div>
+    <div class="container">
+      <div class="quote-block" style="max-width: 900px;">
+        <p class="quote-text" style="color: var(--cream);">
+          Music gives a soul to the universe, wings to the mind, flight to the imagination, and life to everything.
+        </p>
+        <p class="quote-attribution" style="color: var(--muted);">&mdash; Plato</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       BOOK CTA
+       ====================================================== -->
+  <section class="section-pad" style="background: var(--cream);">
+    <div class="container">
+      <div class="home-book-cta">
+        <div class="home-book-cta__text">
+          <div class="section-eyebrow reveal-up">
+            <span class="t-label">Writing Project</span>
+          </div>
+          <h2 class="t-section reveal-up" style="margin-bottom: 20px;">
+            A Book<br><em style="color: var(--chocolate);">in Progress</em>
+          </h2>
+          <p class="t-body reveal-up" style="margin-bottom: 36px;">
+            Beyond the concert stage, Hannah is currently writing her first book — a literary exploration of the intersection between musical practice, discipline, and the search for artistic identity in a changing world.
+          </p>
+          <a href="book.html" class="btn btn-dark btn-arrow reveal-up">Explore the Book</a>
+        </div>
+        <div class="home-book-cta__img reveal-scale">
+          <div class="img-wrap" style="width: 100%; aspect-ratio: 4/5; max-width: 440px; margin-left: auto;">
+            <img
+              src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=700&q=80"
+              alt="Writing and music — notebook and violin"
+              class="parallax-img"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       CONTACT CTA STRIP
+       ====================================================== -->
+  <section class="home-contact-strip">
+    <div class="container" style="text-align: center;">
+      <p class="t-label" style="margin-bottom: 20px; color: var(--gold-lt);">Get in Touch</p>
+      <h2 class="t-sub reveal-up" style="color: var(--ivory); margin-bottom: 36px;">
+        Collaboration, booking,<br>and inquiries welcome.
+      </h2>
+      <a href="mailto:contact@hannahschweiger.com" class="btn btn-light btn-arrow">Contact Hannah</a>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+  <div id="footer-mount"></div>
+
+  <!-- ── CDN Libraries ─────────────────────────────────── -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <!-- ── Site Scripts ──────────────────────────────────── -->
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
+
+<style>
+/* ── Homepage-specific styles ──────────────────────────── */
+
+/* Hero */
+.home-hero {
+  position: relative;
+  height: 100dvh;
+  min-height: 600px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: var(--espresso);
+}
+
+#hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 60% 40%, rgba(28,14,8,0.2) 0%, rgba(28,14,8,0.75) 80%),
+    linear-gradient(to bottom, rgba(28,14,8,0.1) 0%, rgba(28,14,8,0.6) 100%);
+  z-index: 1;
+}
+
+.home-hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  padding-top: var(--nav-h);
+}
+
+.hero-eyebrow {
+  display: block;
+  color: rgba(212, 172, 106, 0.8);
+  margin-bottom: 20px;
+}
+
+.hero-name {
+  color: var(--ivory);
+  margin-bottom: 0;
+  font-size: clamp(4.5rem, 11vw, 10rem);
+}
+
+.hero-subtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  color: rgba(232, 222, 206, 0.6);
+  margin-top: 16px;
+  margin-bottom: 40px;
+  max-width: 40ch;
+}
+
+.hero-cta { display: flex; flex-wrap: wrap; gap: 16px; }
+
+.hero-scroll-hint {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: opacity 0.4s;
+}
+
+.hero-scroll-line {
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, rgba(196,160,90,0.5), transparent);
+}
+
+/* Intro */
+.home-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: clamp(40px, 6vw, 100px);
+  align-items: start;
+}
+
+/* Conservatory feature */
+.home-conservatory {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 600px;
+  background: var(--espresso);
+}
+
+.home-conservatory__img-col {
+  overflow: hidden;
+}
+
+.home-conservatory__text-col {
+  padding: clamp(48px, 8vw, 120px) var(--gutter);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home-conservatory__text-col .t-label { color: var(--gold-lt); }
+.home-conservatory__text-col h2 { color: var(--ivory); }
+.home-conservatory__text-col p  { color: rgba(232,222,206,0.7); }
+
+/* Book CTA */
+.home-book-cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: center;
+}
+
+/* Contact strip */
+.home-contact-strip {
+  background: var(--walnut);
+  padding: clamp(80px, 10vw, 120px) 0;
+}
+
+/* ── Responsive overrides ─────────────────────────────── */
+@media (max-width: 768px) {
+  .home-intro { grid-template-columns: 1fr; }
+  .home-conservatory { grid-template-columns: 1fr; }
+  .home-conservatory__img-col { height: 52vw; min-height: 240px; }
+  .home-book-cta { grid-template-columns: 1fr; }
+  .home-book-cta__img { display: none; }
+  .hero-name { font-size: clamp(3.2rem, 13vw, 5.5rem); }
+  .hero-cta { flex-direction: column; align-items: flex-start; }
+}
+</style>
