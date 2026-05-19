@@ -301,6 +301,39 @@ img { display: block; max-width: 100%; }
 .nav-mobile-links a:hover { color: var(--gold-lt); }
 .nav-mobile-links a.nav-active { color: var(--gold-lt); }
 
+.nav-mobile-close {
+  position: absolute;
+  top: 28px;
+  right: clamp(20px, 4vw, 44px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: 1px solid rgba(250, 247, 240, 0.14);
+  border-radius: 50%;
+  color: rgba(250, 247, 240, 0.65);
+  cursor: pointer;
+  transition: color 0.3s, border-color 0.3s, transform 0.35s var(--ease);
+  /* Starts hidden; fades in when menu opens */
+  opacity: 0;
+  transform: rotate(-45deg) scale(0.7);
+  pointer-events: none;
+}
+
+.nav-mobile.is-open .nav-mobile-close {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+  pointer-events: all;
+  transition-delay: 0.3s;
+}
+
+.nav-mobile-close:hover {
+  color: var(--gold-lt);
+  border-color: rgba(212, 172, 106, 0.4);
+}
+
 .nav-mobile-bottom {
   position: absolute;
   bottom: 50px;

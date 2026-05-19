@@ -46,6 +46,12 @@
       </header>
 
       <div id="nav-mobile" class="nav-mobile" role="dialog" aria-modal="true">
+        <button class="nav-mobile-close" aria-label="Close menu">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="1" y1="1" x2="21" y2="21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <line x1="21" y1="1" x2="1" y2="21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </button>
         <ul class="nav-mobile-links" role="list">${buildItems(NAV_LINKS, active)}</ul>
         <div class="nav-mobile-bottom">
           ${CONTACT_LINKS.map(c => `<a href="${c.href}">${c.label}</a>`).join('')}
@@ -84,7 +90,10 @@
       document.body.style.overflow = open ? 'hidden' : '';
     };
 
+    const closeBtn = menu.querySelector('.nav-mobile-close');
+
     burger.addEventListener('click', toggle);
+    if (closeBtn) closeBtn.addEventListener('click', toggle);
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
       if (open) toggle();
     }));
